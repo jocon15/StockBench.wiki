@@ -4,5 +4,5 @@ Welcome to the StockBench wiki!
 
 - [Building a Strategy](https://github.com/jocon15/StockBench/wiki/Building-a-Strategy)
 - [Rules](https://github.com/jocon15/StockBench/wiki/Rules)
-- [Rules](https://github.com/jocon15/StockBench/wiki/Triggers)
-- [Rules](https://github.com/jocon15/StockBench/wiki/Indicators)
+- [Triggers](https://github.com/jocon15/StockBench/wiki/Triggers)
+- [Indicators](https://github.com/jocon15/StockBench/wiki/Indicators)
