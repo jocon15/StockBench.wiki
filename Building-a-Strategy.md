@@ -98,3 +98,27 @@ Now, the simulator will only buy if `price > 100` AND `RSI < 30`. Notice in this
 Note: The same rules apply to the sell section of the strategy!
 
 ## Finale
+Putting it all together might look something like:
+```
+strategy = {
+    'start': int(time.time()) - const.SECONDS_5_YEAR,
+    'end': int(time.time()),
+    'buy': {
+        'and1': {
+            'RSI': '<40',
+            'SMA20': '>256',
+            }
+    },
+    'sell': {
+        'stop_loss': '50',
+        'RSI': '>60
+    }
+}
+```
+Let's begin the translation with the buy section. 
+
+If `RSI < 40` AND `SMA20 > 256`, then buy.
+
+If `loss > 50` OR `RSI > 60`, then sell.
+
+Just like that, you have a strategy ready to go. See the example on the homepage for setting up and running your simulation. 
