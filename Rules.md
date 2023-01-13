@@ -1,5 +1,3 @@
-# Rules
-
 ## Rules Structure
 Rules are broken down into 2 parts, indicator and trigger. Let's see an example:
 `'RSI': '<30'`
@@ -22,14 +20,33 @@ The trigger should start with the operator. The supported operator types are:
 
 The trigger value should immediately follow the the operator value. Decimal trigger values are not currently supported, so use integer values.
 
+#### Variable Triggers
+StockBench currently offers support for '$price' variable trigger value. An example of the usage is `'SMA20': '>$price'`. The simulator maps the current price of the asset to the comparison for that specific date in the window.
+
 ## Indicators
-Overview of indicators here.
+Indicators are essentially different analytical algorithms to run on the market data.
 
 ### Price
 
 ### Simple Moving Average (SMA)
+SMA is one of the most popular indicators used in asset analysis.
+
+The indicator for SMA allows you to define a custom SMA size, which gets put as the suffix of the indicator.
+```
+'SMA20': '>256'
+
+'SMA200': '=312'
+```
 
 ### Relative Strength Index (RSI)
+RSI is another popular indicator.
+
+The indicator has a default size of 14, but you can specify your own size in the indicator suffix.
+```
+'RSI': '<=30'
+
+'RSI22': '>60'
+```
 
 ### Candle Stick Colors
 
