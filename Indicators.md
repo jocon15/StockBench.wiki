@@ -12,6 +12,8 @@ The indicator for SMA allows you to define a custom SMA size, which gets put as 
 'SMA200': '=312'
 ```
 
+When SMA is charted, it will appear as a line on top of the price data.
+
 ## Relative Strength Index (RSI)
 RSI is another popular indicator.
 
@@ -21,6 +23,8 @@ The indicator has a default size of 14, but you can specify your own size in the
 
 'RSI22': '>60'
 ```
+
+When RSI is charted, the RSI will be plotted on a chart below the price data. Any trigger values defined in the strategy will be plotted as horizontal lines on the RSI chart.
 
 ## Candle Stick Colors
 
