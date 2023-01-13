@@ -1,6 +1,17 @@
 Indicators are essentially different analytical algorithms to run on the market data.
 
 ## Price
+Price is a fundamental aspect of assent analysis. In face, almost all analysis algorithms are based off price.
+
+```
+'price': '=20'
+
+'price': '>30'
+```
+
+Price is charted as candlesticks. Candlesticks (otherwise known as OHLC) are commonly used to showcase the Open, High, Low, and Close prices for a specific interval. In this case, the interval is 1 day. StockBench does not currently support any other intervals of data.
+
+- [ ] image of just a price chart here
 
 ## Simple Moving Average (SMA)
 SMA is one of the most popular indicators used in asset analysis.
