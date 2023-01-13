@@ -5,6 +5,12 @@ Here, `'RSI'` is the indicator. `'<30'` is the trigger. When, you define this ru
 
 Based on the rule structure you set up in the strategy, if the correct conditions are met, the simulator buys and sells.
 
+For more information on triggers and indicators, check out their dedicated pages:
+
+- [Triggers](https://github.com/jocon15/StockBench/wiki/Triggers) 
+- [Indicators](https://github.com/jocon15/StockBench/wiki/Indicators)
+
+
 ## Triggers
 Triggers are generally the same for each rule, but there are some exceptions. For trigger specifics, find the indicator you want below. It'll have trigger specifics if they deviate from the generic here.
 
