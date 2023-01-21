@@ -13,6 +13,14 @@ Price is charted as candlesticks. Candlesticks (otherwise known as OHLC) are com
 
 - [ ] image of just a price chart here
 
+## Volume
+Volume is the amount of shares traded of a specific asset over a certain time period.
+```
+'volume': '=3000000'
+
+'volume': '<100000000'
+```
+
 ## Simple Moving Average (SMA)
 SMA is one of the most popular indicators used in asset analysis.
 
@@ -42,7 +50,10 @@ When RSI is charted, the RSI will be plotted on a chart below the price data. An
 - [ ] add image of rsi chart
 
 ## Candle Stick Colors
+Candle sticks are either red or green. A green candle indicates that the close price was higher than the open price (indicating the asset's value has increased). The candle is red if the close price is less than the open price (indicating the asset's value has decreased). 
 
 ## Stop Profit
+Profit is relative to the position that is currently open. 
 
 ## Stop Loss
+Loss is relative to the position that is currently open.
