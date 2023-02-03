@@ -122,3 +122,5 @@ If `RSI < 40` AND `SMA20 > 256`, then buy.
 If `loss > 50` OR `RSI > 60`, then sell.
 
 Just like that, you have a strategy ready to go. See the example on the homepage for setting up and running your simulation. 
+
+Next Step: [Rules](https://github.com/jocon15/StockBench/wiki/Rules)
