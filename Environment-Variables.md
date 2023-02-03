@@ -12,4 +12,4 @@ Add the API key and secret key to the environment variables. Make sure you use t
 
 That's it!
 
-Next Step: [Building a Strategy]()
+Next Step: [Building a Strategy](https://github.com/jocon15/StockBench/wiki/Building-a-Strategy)
