@@ -15,3 +15,5 @@ The trigger value should immediately follow the the operator value. Decimal trig
 
 #### Variable Triggers
 StockBench currently offers support for '$price' variable trigger value. An example of the usage is `'SMA20': '>$price'`. The simulator maps the current price of the asset to the comparison for that specific date in the window.
+
+Next Step: [Indicators](https://github.com/jocon15/StockBench/wiki/Indicators)
