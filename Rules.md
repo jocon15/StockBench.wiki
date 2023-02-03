@@ -10,5 +10,4 @@ For more information on triggers and indicators, check out their dedicated pages
 - [Triggers](https://github.com/jocon15/StockBench/wiki/Triggers) 
 - [Indicators](https://github.com/jocon15/StockBench/wiki/Indicators)
 
-
-
+Next Step: [Triggers](https://github.com/jocon15/StockBench/wiki/Triggers)
