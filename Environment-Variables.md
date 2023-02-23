@@ -10,6 +10,8 @@ Add the API key and secret key to the environment variables. Make sure you use t
 
 ![Env Vars](https://github.com/jocon15/StockBench/blob/master/images/env_vars.png)
 
+**Make sure you restart your PC after creating or editing environment variables. Failure to restart may cause errors.**
+
 That's it!
 
 Next Step: [Building a Strategy](https://github.com/jocon15/StockBench/wiki/Building-a-Strategy)
