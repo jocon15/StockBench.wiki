@@ -13,7 +13,8 @@ Price is a fundamental aspect of assent analysis. In face, almost all analysis a
 
 Price is charted as candlesticks. Candlesticks (otherwise known as OHLC) are commonly used to showcase the Open, High, Low, and Close prices for a specific interval. In this case, the interval is 1 day. StockBench does not currently support any other intervals of data.
 
-- [ ] image of just a price chart here
+## Candle Stick Colors
+Candle sticks are either red or green. A green candle indicates that the close price was higher than the open price (indicating the asset's value has increased). The candle is red if the close price is less than the open price (indicating the asset's value has decreased). 
 
 ## Volume
 Volume is the amount of shares traded of a specific asset over a certain time period.
@@ -33,16 +34,22 @@ The indicator for SMA allows you to define a custom SMA size, which gets put as 
 'SMA200': '=312'
 ```
 
-When SMA is charted, it will appear as a line on top of the price data.
+## Exponential Moving Average (EMA)
+EMA is another popular indicator resembling simple moving average.
 
-- [ ] add image of sma chart
+The indicator for EMA allows you to define a custom EMA size, which gets put as the suffix of the indicator. 
+```
+'EMA20': '>256'
+
+'EMA200': '=312'
+```
 
 # Oscillators
 
 ## Relative Strength Index (RSI)
-RSI is another popular indicator.
+RSI is a popular oscillator indicator.
 
-The indicator has a default size of 14, but you can specify your own size in the indicator suffix.
+The indicator has a default size of 14, but can be modified with an indicator suffix.
 ```
 'RSI': '<=30'
 
@@ -51,10 +58,14 @@ The indicator has a default size of 14, but you can specify your own size in the
 
 When RSI is charted, the RSI will be plotted on a chart below the price data. Any trigger values defined in the strategy will be plotted as horizontal lines on the RSI chart.
 
-- [ ] add image of rsi chart
+## Stochastic Oscillator
+Stochastic oscillator is another popular oscillator that resembles RSI.
+The indicator has a default size of 14, but can be modified with an indicator suffix.
+```
+'stochastic': '<=20'
 
-## Candle Stick Colors
-Candle sticks are either red or green. A green candle indicates that the close price was higher than the open price (indicating the asset's value has increased). The candle is red if the close price is less than the open price (indicating the asset's value has decreased). 
+'stochastic22': '>80'
+```
 
 # Non-charted semi-Indicators
 
