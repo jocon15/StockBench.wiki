@@ -16,14 +16,6 @@ Price is charted as candlesticks. Candlesticks (otherwise known as OHLC) are com
 ## Candle Stick Colors
 Candle sticks are either red or green. A green candle indicates that the close price was higher than the open price (indicating the asset's value has increased). The candle is red if the close price is less than the open price (indicating the asset's value has decreased). 
 
-## Volume
-Volume is the amount of shares traded of a specific asset over a certain time period.
-```
-'volume': '=3000000'
-
-'volume': '<100000000'
-```
-
 ## Simple Moving Average (SMA)
 SMA is one of the most popular indicators used in asset analysis.
 
@@ -45,6 +37,14 @@ The indicator for EMA allows you to define a custom EMA size, which gets put as 
 ```
 
 # Oscillators
+
+## Volume
+Volume is the amount of shares traded of a specific asset over a certain time period.
+```
+'volume': '=3000000'
+
+'volume': '<100000000'
+```
 
 ## Relative Strength Index (RSI)
 RSI is a popular oscillator indicator.
