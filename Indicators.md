@@ -1,5 +1,7 @@
 Indicators are essentially different analytical algorithms to run on the market data.
 
+# Overlays
+
 ## Price
 Price is a fundamental aspect of assent analysis. In face, almost all analysis algorithms are based off price.
 
@@ -35,6 +37,8 @@ When SMA is charted, it will appear as a line on top of the price data.
 
 - [ ] add image of sma chart
 
+# Oscillators
+
 ## Relative Strength Index (RSI)
 RSI is another popular indicator.
 
@@ -51,6 +55,8 @@ When RSI is charted, the RSI will be plotted on a chart below the price data. An
 
 ## Candle Stick Colors
 Candle sticks are either red or green. A green candle indicates that the close price was higher than the open price (indicating the asset's value has increased). The candle is red if the close price is less than the open price (indicating the asset's value has decreased). 
+
+# Non-charted semi-Indicators
 
 ## Stop Profit
 Profit is relative to the position that is currently open. 
